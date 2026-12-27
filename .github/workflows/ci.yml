@@ -1,22 +1,24 @@
 
-name: Project Documentation CI
+name: Documentation Validation
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   pull_request:
-    branches: [main]
+    branches:
+      - main
 
 jobs:
-  documentation-check:
+  validate-documentation:
     name: Check Project Documentation
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Check Required Files
+      - name: Validate required documentation files
         run: |
           files=(
             "README.md"
@@ -26,6 +28,9 @@ jobs:
             "docs/04-proposed-methodology.md"
             "docs/05-system-architecture.md"
             "docs/06-project-roadmap.md"
+            "docs/07-project-pipeline.md"
+            "docs/08-references.md"
+            "diagrams/system-architecture.md"
           )
 
           for file in "${files[@]}"; do
@@ -34,7 +39,7 @@ jobs:
               exit 1
             fi
 
-            echo "PASS: $file"
+            echo "PASS: $file exists and is not empty"
           done
 
-          echo "All required documentation files are present!"
+          echo "All required documentation files passed validation."
