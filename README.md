@@ -59,6 +59,7 @@ Detailed information about the project is available in the `docs/` directory.
 | [System Architecture](docs/05-system-architecture.md) | Proposed system components |
 | [Project Roadmap](docs/06-project-roadmap.md) | Planned development phases |
 | [Project Pipeline](docs/07-project-pipeline.md) | Proposed end-to-end workflow |
+| [Research References](docs/08-references.md) | Research papers reviewed and their relevance to the project |
 
 ## Current Progress
 
