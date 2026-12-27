@@ -1,0 +1,76 @@
+# Research References
+
+This document lists the research papers reviewed during the initial research phase of the Crime Pattern Analysis and Hotspot Prediction project.
+
+## 1. Research Papers Reviewed
+
+### Paper 1: Explainable AI Framework for Spatial Hotspot Detection and Temporal Forecasting of Urban Crime (2026)
+
+**Authors:** S. Bose et al.
+
+**Publication:** 2026
+
+**Link:** https://link.springer.com/article/10.1007/s44163-026-02388-5
+
+**Relevance to the project:**
+
+This paper explores machine learning and explainable AI approaches for identifying spatial crime hotspots and forecasting crime trends.
+
+**Identified limitation from our literature survey:**
+
+The reviewed work highlights the need to further investigate external factors such as weather conditions, economic indicators and major events in crime forecasting.
+
+### Paper 2: Hybrid ST-ResNet and LSTM Approach for Precise Crime Hotspot Prediction (2025)
+
+**Authors:** N. Shahmoradi et al.
+
+**Publication:** Scientific Reports, 2025
+
+**Link:** https://www.nature.com/articles/s41598-025-24559-7
+
+**Relevance to the project:**
+
+This research combines spatial and temporal modelling approaches to improve crime hotspot prediction.
+
+**Identified limitation from our literature survey:**
+
+The need for clearer explanations of the factors contributing to individual hotspot predictions.
+
+### Paper 3: Multi-Density Crime Predictor: An Approach to Forecast Criminal Activities in Multi-Density Crime Hotspots (2024)
+
+**Authors:** E. Cesario, M. Lindia and G. Vinci
+
+**Publication:** Journal of Big Data, Volume 11, 2024
+
+**Link:** https://link.springer.com/article/10.1186/s40537-024-00935-4
+
+**Relevance to the project:**
+
+The paper explores multi-density clustering and forecasting techniques to identify crime hotspots and predict future criminal activity.
+
+**Identified limitation from our literature survey:**
+
+The need for more detailed analysis of individual crime categories rather than relying mainly on overall crime counts.
+
+## 2. Research Gaps Identified
+
+Based on the initial literature survey, the project focuses on investigating the following areas:
+
+1. Integration of external factors such as weather, holidays and festivals with historical crime records.
+2. Explainability of machine learning-based hotspot predictions using SHAP.
+3. Category-specific geographical and temporal crime pattern analysis.
+
+## 3. Additional Sources Mentioned in the Project Presentation
+
+The project presentation also refers to the following sources as supporting evidence:
+
+- Susmitha et al. (2026) – Research concerning the spatial clustering of domestic violence across Indian districts.
+- National Crime Records Bureau (NCRB), 2024 – Crime statistics and records.
+
+Their complete bibliographic details and source links still need to be added.
+
+## 4. Current Status
+
+Three research papers were reviewed during the initial research phase.
+
+The references and research gaps documented here reflect the literature survey presented during the project's second review. Further literature review and validation will be carried out during subsequent project phases.
